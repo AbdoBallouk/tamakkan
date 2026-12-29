@@ -1,9 +1,9 @@
 
 // Cache only verified static assets, never licenses, private keys or decrypted pages.
 "use strict";
-const files=JSON.parse('{"index.html":"d57998df1cc00b734d4f426483a1374986e025da25d987e592cccc5b16d7d955","icon-192.png":"062f212fddfd2766fbe6a2a0fbb641d96c1f3257e7781e4ccfcca406dd9d9c6e","icon-512.png":"839dd7f0b782422c5fb23325c293aa76aaa01c913f90af969a614f1177efe0c8","touch.png":"989cfbd13a3e0f57857a6869e285afa2dd9b0a98deca9345c36aa154a9ea8154","app.webmanifest":"50dec5879e776087733c2692c436e0cf3b49afc8599808cb2d4ec2f733c73c6f"}');
+const files=JSON.parse('{"index.html":"39ae1498628944c49a56804a276f45e25c4f1752cfe6c338b1e3fe47cbb58a10","icon-192.png":"062f212fddfd2766fbe6a2a0fbb641d96c1f3257e7781e4ccfcca406dd9d9c6e","icon-512.png":"839dd7f0b782422c5fb23325c293aa76aaa01c913f90af969a614f1177efe0c8","touch.png":"989cfbd13a3e0f57857a6869e285afa2dd9b0a98deca9345c36aa154a9ea8154","app.webmanifest":"50dec5879e776087733c2692c436e0cf3b49afc8599808cb2d4ec2f733c73c6f"}');
 const prefix="tmk.offline:"+self.registration.scope+":";
-const name=prefix+"15109bab71c298dc6c5e",url=p=>new URL(p,self.registration.scope).href;
+const name=prefix+"7a35aceebcdc630b9494",url=p=>new URL(p,self.registration.scope).href;
 const allow=new Map(Object.keys(files).map(p=>[url(p),p]));
 allow.set(url("./"),"index.html");
 async function install(){
